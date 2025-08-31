@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+    <link rel="stylesheet" href="signup.css">
+      <link rel="icon" type="image/png" href="./Quick cash LOGO ALL COLORS-01.png">
+</head>
+<body>
+    <div class="wrapper">
+        <h2>Apply For <span>Quick Cash</span> Now!</h2>
+        <form action="success.html" method="get" onsubmit=" return validateForm()" id="form">
+            <input type="text" name="Name" id="Username" placeholder="Name">
+            <div id="Nameerror" class="error"></div>
+         
+            <input type="text" name="Email" id="Email" placeholder="Email">
+            <div id="Emailerror" class="error"></div>
+
+            <input type="text" name="Password" id="Password" placeholder="Password">
+            <div id="Passerror" class="error"></div>
+
+            <input type="text" name="Confirm-Password" id="C-password" placeholder="Confirm Password">
+            <div id="Passerror2" class="error"></div>
+
+            <button type="submit">Register</button>
+        </form>
+        <p>Already have an account? <a href="login.html"><span>Login</span></a></p>
+    </div>
+
+<script src="sign.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+  --text-color: black;
+  --header-color: green;
+  --base-color: white;
+  --active-color:red;
+}
+
+
+ *{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+}
+   
+htmk{
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  color: var(--text-color);
+
+}
+
+ .wrapper{
+  height: 550px;
+  width: 400px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+ margin-left: 400px;
+ margin-top: 50px;
+  padding: 10px;
+  border: 3px solid var(--header-color);
+  border-radius: 10px;
+ }
+
+
+ h2{
+padding: 5px;
+color: var(--header-color);
+font-size: 1.8rem;
+
+ }
+
+ form{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+ }
+
+ form> input{
+  padding: 5px;
+  width: 300px;
+  border: 2px solid var(--text-color);
+ }
+
+ form>input:active{
+  border-color: var(--active-color);
+ }
+
+ button{
+  background-color: var(--header-color);
+  width: 150px;
+  padding: 10px;
+  border-radius: 30px;
+  color: var(--base-color);
+  margin: 8px;
+ }
+
+ a{
+  text-decoration: none;
+  color: var(--header-color);
+  font-size: 1rem;
+ }
+
+ .error{
+  color: red;
+  text-align: left;
+ }

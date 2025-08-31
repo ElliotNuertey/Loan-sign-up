@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="signup.css">
+          <link rel="icon" type="image/png" href="./Quick cash LOGO ALL COLORS-01.png">
+<style>
+    .error{
+  color: red;
+  text-align: left;
+ }
+</style>
+</head>
+<body>
+  
+  <div class="wrapper">
+          <h2>Welcome Back! We Miss You</h2>
+    <form action="signup.html" onsubmit ="return validateform()" id = "logged" method="get">
+        <input type="text" name="Email" id="Email" placeholder="Email">
+        <div id="emailerror" class="error"></div>
+
+        <input type="text" name="Password" id="Password" placeholder="Password">
+        <div id="passerror" class="error"></div>
+        <button type="submit">Login</button>
+    </form>
+    </div>
+    <script>
+        function validateform() {
+            let Name = document.getElementById('Email').value.trim();
+            let Password = document.getElementById('Password').value;
+
+            let Eerror = document.getElementById('emailerror');
+            let Perror = document.getElementById('passerror');
+
+            Eerror.innerHTML= "";
+            Perror.innerHTML = "";
+
+             let valid = true;
+             
+             if (!Name.includes('@')|| !Name.includes('.')){ Eerror.innerHTML = "Enter a valid email address";
+                valid = false;
+              }
+
+              if (Password < 8 || Password >15){Perror.innerHTML = "Enter a password of more than 8 characters but less than 15";
+                valid = false;
+              }
+
+              if (!valid){ return valid};
+        }
+
+        let logged = document.getElementById('logged');
+        logged.addEventListener('submit',validateform);
+    </script>
+</body>
+</html>
